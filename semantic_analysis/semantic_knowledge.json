@@ -1,0 +1,74 @@
+{
+  "discovered_patterns": {
+    "EXTRACT_PATTERN": 83,
+    "TRANSFORM_PATTERN": 120,
+    "MAP_OPERATION": 103,
+    "FILTER_OPERATION": 76,
+    "LOAD_PATTERN": 98,
+    "PROMISE_PATTERN": 42,
+    "MONGODB_INSERT": 9,
+    "ASYNC_AWAIT_PATTERN": 146,
+    "MONGODB_QUERY": 69,
+    "REDUCE_OPERATION": 29,
+    "MONGODB_UPDATE": 1
+  },
+  "domain_concepts": {
+    "filter": {
+      "average_confidence": 0.6075757575757575,
+      "occurrences": 132
+    },
+    "structure": {
+      "average_confidence": 0.607142857142857,
+      "occurrences": 112
+    },
+    "transformation": {
+      "average_confidence": 0.6378378378378381,
+      "occurrences": 37
+    },
+    "clustering": {
+      "average_confidence": 0.6344827586206897,
+      "occurrences": 29
+    },
+    "dataprocess": {
+      "average_confidence": 0.625,
+      "occurrences": 16
+    },
+    "workspace": {
+      "average_confidence": 0.6057971014492755,
+      "occurrences": 69
+    },
+    "planification": {
+      "average_confidence": 0.6434782608695652,
+      "occurrences": 23
+    },
+    "diagram": {
+      "average_confidence": 0.6000000000000002,
+      "occurrences": 31
+    }
+  },
+  "complexity_analysis": {
+    "HIGH_CONDITIONAL_COMPLEXITY": 90,
+    "LONG_FUNCTION": 204,
+    "HIGH_LOOP_COMPLEXITY": 26,
+    "DEEP_NESTING": 57,
+    "MANY_ARROW_FUNCTIONS": 123
+  },
+  "relationships": [],
+  "business_rules": [
+    {
+      "rule": "System uses asynchronous operations extensively",
+      "confidence": 0.9,
+      "evidence": "146 occurrences"
+    },
+    {
+      "rule": "System performs MongoDB queries for data retrieval",
+      "confidence": 0.95,
+      "evidence": "69 occurrences"
+    },
+    {
+      "rule": "System implements complete ETL pipeline",
+      "confidence": 1.0,
+      "evidence": "All ETL patterns detected"
+    }
+  ]
+}
